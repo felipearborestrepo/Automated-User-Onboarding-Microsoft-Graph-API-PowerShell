@@ -185,3 +185,17 @@ Write-Host "  Failed          : $failed" -ForegroundColor Red
 **CSV file results**
 
 <img width="1042" height="154" alt="Screenshot 2026-08-03 at 22 06 48" src="https://github.com/user-attachments/assets/f0db7477-442c-4598-8ec3-8e04e9ead71d" />
+
+**Entra Admin Center Results**
+
+<img width="1420" height="570" alt="Screenshot 2026-08-03 at 22 09 45" src="https://github.com/user-attachments/assets/2082c2e8-d008-418f-ba14-4cd084a77fe7" />
+
+<img width="1426" height="428" alt="Screenshot 2026-08-03 at 22 10 08" src="https://github.com/user-attachments/assets/58241ed2-e71b-4c62-81cb-97f0e0ca991b" />
+
+<img width="1419" height="476" alt="Screenshot 2026-08-03 at 22 11 02" src="https://github.com/user-attachments/assets/866348dd-c2d1-45a7-bacb-5a9b6b32c421" />
+
+<img width="1417" height="432" alt="Screenshot 2026-08-03 at 22 10 43" src="https://github.com/user-attachments/assets/ebed387e-8ec8-411c-8a15-a7243eeea231" />
+
+<img width="1419" height="449" alt="Screenshot 2026-08-03 at 22 11 25" src="https://github.com/user-attachments/assets/5dc455b9-3cb9-44b9-afd8-96d93d4e39e2" />
+
+<img width="1424" height="423" alt="Screenshot 2026-08-03 at 22 11 50" src="https://github.com/user-attachments/assets/c6396b3d-eadc-4e33-8509-40b19d5c4992" />
